@@ -38,6 +38,7 @@ a:hover {
     font-weight: 600;
     line-height: 1.2;
     padding-bottom: 20px;
+    padding-top: 10px;
 }
 .subtitle {
     font-weight: 400;
@@ -51,6 +52,8 @@ a:hover {
 	position: relative;
 }
 h4 {
+    padding-top: 10px;
+    padding-bottom: 10px;
     font-weight: 600;
 }
 
@@ -140,6 +143,11 @@ h4 {
     height: auto;
     border-radius: 4px; /* Optional: adds a slight roundness */
     box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Optional: makes it "pop" */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 .pub-figure figcaption {
